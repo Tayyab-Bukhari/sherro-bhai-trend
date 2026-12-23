@@ -13,6 +13,8 @@ export type ThemeColors = {
   surfaceBright: string;
   outline: string;
   outlineVariant: string;
+  /** Soft edge under cards; includes its own transparency. */
+  shadow: string;
   onSurface: string;
   onSurfaceMuted: string;
 

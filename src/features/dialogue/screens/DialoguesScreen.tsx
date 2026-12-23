@@ -18,7 +18,7 @@ import { AURA_TAP, usePlayerStore } from '@/features/player/store/playerStore';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
 import { voice } from '@/services/voice/voice';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { CharacterAvatar, speakerColor } from '../components/CharacterAvatar';
 import { FilterChips } from '../components/FilterChips';
@@ -116,7 +116,11 @@ function ClipCard({
 
   return (
     <View
-      style={[styles.card, { backgroundColor: colors.surfaceContainerLow }]}
+      style={[
+        cardEdge(colors),
+        styles.card,
+        { backgroundColor: colors.surfaceContainerLow },
+      ]}
     >
       <View style={styles.row}>
         <CharacterAvatar speaker={clip.speaker} size={36} />
@@ -178,6 +182,7 @@ function SponsorCard() {
   return (
     <View
       style={[
+        cardEdge(colors),
         styles.card,
         styles.row,
         styles.sponsor,
@@ -236,6 +241,7 @@ export function DialoguesScreen() {
     >
       <View
         style={[
+          cardEdge(colors),
           styles.card,
           styles.row,
           styles.sponsor,

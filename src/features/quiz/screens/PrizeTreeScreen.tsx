@@ -12,7 +12,7 @@ import {
   type IconName,
   showDialog,
 } from '@/components/ui';
-import { radius, spacing, useTheme, type ThemeColors } from '@/theme';
+import { cardEdge, radius, spacing, useTheme, type ThemeColors } from '@/theme';
 
 import {
   formatMoney,
@@ -97,6 +97,7 @@ export function PrizeTreeScreen() {
     >
       <View
         style={[
+          cardEdge(colors),
           styles.card,
           {
             backgroundColor: colors.surfaceContainer,

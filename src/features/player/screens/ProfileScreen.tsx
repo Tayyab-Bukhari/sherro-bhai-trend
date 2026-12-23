@@ -25,7 +25,7 @@ import { useQuizStore } from '@/features/quiz/store/quizStore';
 import type { Lifeline } from '@/features/quiz/types';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { PlayerAvatar } from '../components/PlayerAvatar';
 import { guestProfile } from '../data/profile';
@@ -96,6 +96,7 @@ export function ProfileScreen() {
     >
       <View
         style={[
+          cardEdge(colors),
           styles.id,
           {
             backgroundColor: colors.surfaceContainer,
@@ -159,6 +160,7 @@ export function ProfileScreen() {
 
       <View
         style={[
+          cardEdge(colors),
           styles.switches,
           { backgroundColor: colors.surfaceContainerLow },
         ]}

@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, View, type ImageSourcePropType } from 'react-native';
 
 import { TopCroppedImage } from '@/components/ui';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 type Props = {
   image: ImageSourcePropType;
@@ -26,6 +26,7 @@ export function ShowcaseCard({
   return (
     <View
       style={[
+        cardEdge(colors),
         styles.card,
         grow && styles.grow,
         { backgroundColor: colors.surfaceContainer },

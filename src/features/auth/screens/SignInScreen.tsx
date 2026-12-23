@@ -14,7 +14,7 @@ import {
 import { useSessionStore } from '@/features/auth/store/sessionStore';
 import { CharacterAvatar } from '@/features/dialogue/components/CharacterAvatar';
 import { useSettingsStore } from '@/features/settings/store/settingsStore';
-import { radius, spacing, useTheme, type ThemeColors } from '@/theme';
+import { cardEdge, radius, spacing, useTheme, type ThemeColors } from '@/theme';
 
 const comingSoon = (feature: string) =>
   showDialog('Coming soon', `${feature} is not available yet.`);
@@ -108,7 +108,11 @@ export function SignInScreen({
         </View>
 
         <View
-          style={[styles.card, { backgroundColor: colors.surfaceContainer }]}
+          style={[
+            cardEdge(colors),
+            styles.card,
+            { backgroundColor: colors.surfaceContainer },
+          ]}
         >
           <View style={styles.field}>
             <AppText variant="labelSm">Phone or Email</AppText>

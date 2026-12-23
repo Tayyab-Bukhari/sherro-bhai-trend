@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/ui';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { lifelineGuide } from '../data/lifelines';
 import type { Lifeline } from '../types';
@@ -57,6 +57,7 @@ export function LifelineLoading({
       accessibilityRole="progressbar"
       accessibilityLiveRegion="polite"
       style={[
+        cardEdge(colors),
         styles.card,
         {
           backgroundColor: colors.surfaceContainer,

@@ -17,6 +17,7 @@ export const neon: Theme = {
     surfaceBright: '#1F3B36',
     outline: '#7FA39C',
     outlineVariant: '#2E524B',
+    shadow: '#00000080',
     onSurface: '#DFFBF5',
     onSurfaceMuted: '#B4DCD3',
     primary: '#5EF2D6',

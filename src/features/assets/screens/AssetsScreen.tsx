@@ -13,7 +13,7 @@ import {
 import { usePlayerStore } from '@/features/player/store/playerStore';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { FilterChips } from '@/features/dialogue/components/FilterChips';
 import { AssetPicture } from '../components/AssetPicture';
@@ -85,6 +85,7 @@ export function AssetsScreen() {
             <View
               key={asset.id}
               style={[
+                cardEdge(colors),
                 styles.card,
                 {
                   backgroundColor: colors.surfaceContainer,

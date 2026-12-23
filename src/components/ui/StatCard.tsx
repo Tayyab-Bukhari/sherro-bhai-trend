@@ -1,7 +1,7 @@
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
 
-import { radius, spacing, useTheme, type ThemeColors } from '@/theme';
+import { cardEdge, radius, spacing, useTheme, type ThemeColors } from '@/theme';
 
 import { AppText } from './AppText';
 
@@ -12,7 +12,11 @@ export function StatCard({ label, value, color = 'onSurface' }: Props) {
   const { colors } = useTheme();
   return (
     <View
-      style={[styles.stat, { backgroundColor: colors.surfaceContainerLow }]}
+      style={[
+        cardEdge(colors),
+        styles.stat,
+        { backgroundColor: colors.surfaceContainerLow },
+      ]}
     >
       <AppText variant="caption" color="onSurfaceMuted">
         {label}

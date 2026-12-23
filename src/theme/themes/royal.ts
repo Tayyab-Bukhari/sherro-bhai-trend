@@ -17,6 +17,7 @@ export const royal: Theme = {
     surfaceBright: '#412C5C',
     outline: '#A393B8',
     outlineVariant: '#4E3C69',
+    shadow: '#00000080',
     onSurface: '#F0E6FF',
     onSurfaceMuted: '#D2C3E6',
     primary: '#FFD66B',

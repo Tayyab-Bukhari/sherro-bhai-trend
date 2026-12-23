@@ -20,7 +20,7 @@ import { useRewardedAd } from '@/features/ads/components/useRewardedAd';
 import { useIsGuest } from '@/features/auth/store/sessionStore';
 import { CharacterAvatar } from '@/features/dialogue/components/CharacterAvatar';
 import { usePlayerStore } from '@/features/player/store/playerStore';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { LifelineBar } from '../components/LifelineBar';
 import { LifelineLoading } from '../components/LifelineLoading';
@@ -183,7 +183,11 @@ export function QuizScreen() {
   return (
     <Screen testID="quiz-screen" header={header}>
       <View
-        style={[styles.host, { backgroundColor: colors.surfaceContainerLow }]}
+        style={[
+          cardEdge(colors),
+          styles.host,
+          { backgroundColor: colors.surfaceContainerLow },
+        ]}
       >
         <View>
           <CharacterAvatar speaker="sherro" size={64} borderWidth={2} />
@@ -227,6 +231,7 @@ export function QuizScreen() {
 
       <View
         style={[
+          cardEdge(colors),
           styles.question,
           {
             backgroundColor: colors.surfaceContainer,

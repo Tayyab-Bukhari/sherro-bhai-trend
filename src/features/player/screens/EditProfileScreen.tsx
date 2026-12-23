@@ -16,7 +16,7 @@ import {
 } from '@/features/auth/store/sessionStore';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { PLAYER_AVATARS, PlayerAvatar } from '../components/PlayerAvatar';
 
@@ -50,7 +50,13 @@ export function EditProfileScreen() {
         <TopBar title="EDIT PROFILE" onBack={() => navigation.goBack()} />
       }
     >
-      <View style={[styles.card, { backgroundColor: colors.surfaceContainer }]}>
+      <View
+        style={[
+          cardEdge(colors),
+          styles.card,
+          { backgroundColor: colors.surfaceContainer },
+        ]}
+      >
         <AppText variant="labelSm">Choose your avatar</AppText>
         <View style={styles.avatars}>
           {PLAYER_AVATARS.map(({ id, label }) => (

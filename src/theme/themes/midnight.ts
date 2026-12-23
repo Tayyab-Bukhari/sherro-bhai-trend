@@ -16,6 +16,7 @@ export const midnight: Theme = {
     surfaceBright: '#343947',
     outline: '#8D90A0',
     outlineVariant: '#434655',
+    shadow: '#00000080',
     onSurface: '#DEE2F4',
     onSurfaceMuted: '#C3C6D7',
     primary: '#B4C5FF',

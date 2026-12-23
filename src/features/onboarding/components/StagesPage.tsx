@@ -2,7 +2,7 @@ import React from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { AppText, Icon } from '@/components/ui';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { PageCopy } from './PageCopy';
 import { ShowcaseCard } from './ShowcaseCard';
@@ -25,7 +25,11 @@ export function StagesPage() {
       </ShowcaseCard>
 
       <View
-        style={[styles.ladder, { backgroundColor: colors.surfaceContainer }]}
+        style={[
+          cardEdge(colors),
+          styles.ladder,
+          { backgroundColor: colors.surfaceContainer },
+        ]}
       >
         <View style={[styles.row, { backgroundColor: colors.secondary }]}>
           <AppText variant="mono" color="onSecondary">

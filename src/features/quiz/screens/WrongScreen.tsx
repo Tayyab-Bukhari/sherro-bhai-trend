@@ -4,7 +4,7 @@ import { StyleSheet, View } from 'react-native';
 
 import { AppButton, AppText, Icon, showDialog } from '@/components/ui';
 import { useRewardedAd } from '@/features/ads/components/useRewardedAd';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { ResultLayout } from '../components/ResultLayout';
 import { formatMoney } from '../engine/ladder';
@@ -91,7 +91,13 @@ export function WrongScreen() {
         </>
       }
     >
-      <View style={[styles.card, { backgroundColor: colors.surfaceContainer }]}>
+      <View
+        style={[
+          cardEdge(colors),
+          styles.card,
+          { backgroundColor: colors.surfaceContainer },
+        ]}
+      >
         {selected !== null && (
           <View
             style={[styles.row, { backgroundColor: colors.errorContainer }]}

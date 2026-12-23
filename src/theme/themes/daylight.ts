@@ -15,6 +15,7 @@ export const daylight: Theme = {
     surfaceBright: '#E2E5F4',
     outline: '#6B6F7E',
     outlineVariant: '#C3C6D7',
+    shadow: '#1A23552E',
     onSurface: '#171B28',
     onSurfaceMuted: '#434655',
     primary: '#0B4FD6',

@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { AppButton, AppText } from '@/components/ui';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { ResultLayout } from '../components/ResultLayout';
 import { formatPrize, PRIZE_LADDER } from '../engine/ladder';
@@ -72,6 +72,7 @@ export function CorrectScreen() {
     >
       <View
         style={[
+          cardEdge(colors),
           styles.card,
           {
             backgroundColor: colors.surfaceContainer,

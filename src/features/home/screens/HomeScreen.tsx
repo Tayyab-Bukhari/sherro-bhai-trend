@@ -32,7 +32,7 @@ import { useQuizStore } from '@/features/quiz/store/quizStore';
 import { FREE_SPINS_PER_DAY } from '@/features/rewards/engine/spin';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { ACHIEVEMENTS } from '../data/achievements';
 
@@ -72,6 +72,7 @@ export function HomeScreen() {
   };
 
   const card = {
+    ...cardEdge(colors),
     backgroundColor: colors.surfaceContainer,
     borderColor: colors.outlineVariant,
   };

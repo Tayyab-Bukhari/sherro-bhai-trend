@@ -1,7 +1,7 @@
 import React from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
-import { radius, spacing, useTheme, type ThemeColors } from '@/theme';
+import { cardEdge, radius, spacing, useTheme, type ThemeColors } from '@/theme';
 
 import { AppText } from './AppText';
 import { Icon } from './Icon';
@@ -28,6 +28,7 @@ export function LinkRow(props: Props) {
       accessibilityRole="button"
       onPress={onPress}
       style={[
+        cardEdge(colors),
         styles.link,
         tile && styles.tile,
         {

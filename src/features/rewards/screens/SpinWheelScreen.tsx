@@ -14,7 +14,7 @@ import {
 import { useRewardedAd } from '@/features/ads/components/useRewardedAd';
 import { CharacterAvatar } from '@/features/dialogue/components/CharacterAvatar';
 import { usePlayerStore } from '@/features/player/store/playerStore';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { pickSegment, REWARD_LINES, spinRotation, WHEEL } from '../engine/spin';
 
@@ -86,7 +86,11 @@ export function SpinWheelScreen() {
       }
     >
       <View
-        style={[styles.quote, { backgroundColor: colors.surfaceContainerLow }]}
+        style={[
+          cardEdge(colors),
+          styles.quote,
+          { backgroundColor: colors.surfaceContainerLow },
+        ]}
       >
         <CharacterAvatar speaker="sherro" size={48} borderWidth={2} />
         <AppText variant="bodySm" style={styles.fill}>
@@ -127,6 +131,7 @@ export function SpinWheelScreen() {
 
       <View
         style={[
+          cardEdge(colors),
           styles.reward,
           {
             backgroundColor: colors.surfaceContainer,

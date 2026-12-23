@@ -3,7 +3,7 @@ import React from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { AppButton, AppText, Blurred, Icon } from '@/components/ui';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { useIsGuest } from '../store/sessionStore';
 
@@ -21,7 +21,13 @@ function LockOverlay({ message, back }: Lock) {
       testID="locked-screen"
       style={[StyleSheet.absoluteFill, styles.overlay]}
     >
-      <View style={[styles.card, { backgroundColor: colors.surfaceContainer }]}>
+      <View
+        style={[
+          cardEdge(colors),
+          styles.card,
+          { backgroundColor: colors.surfaceContainer },
+        ]}
+      >
         <View
           style={[
             styles.badge,

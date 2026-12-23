@@ -3,7 +3,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { AppText, Icon } from '@/components/ui';
 import { CharacterAvatar } from '@/features/dialogue/components/CharacterAvatar';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import type { Lifeline } from '../types';
 
@@ -53,6 +53,7 @@ export function LifelineBar({
             disabled={off}
             onPress={() => onUse(id)}
             style={[
+              cardEdge(colors),
               styles.tile,
               { backgroundColor: colors.surfaceContainerHigh },
               used.includes(id) && styles.used,

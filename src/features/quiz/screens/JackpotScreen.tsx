@@ -15,7 +15,7 @@ import { assetImages } from '@/features/assets/data/images';
 import { usePlayerStore } from '@/features/player/store/playerStore';
 import { quizApi } from '@/services/api/quizApi';
 import { useApi } from '@/services/api/useApi';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { JACKPOT_NAME, TOTAL_STAGES } from '../engine/ladder';
 
@@ -53,6 +53,7 @@ export function JackpotScreen() {
       <View style={styles.body}>
         <View
           style={[
+            cardEdge(colors),
             styles.hero,
             {
               backgroundColor: colors.surfaceContainer,
@@ -89,6 +90,7 @@ export function JackpotScreen() {
                 accessibilityState={{ selected: asset.id === picked }}
                 onPress={() => setPicked(asset.id)}
                 style={[
+                  cardEdge(colors),
                   styles.option,
                   {
                     backgroundColor: colors.surfaceContainer,

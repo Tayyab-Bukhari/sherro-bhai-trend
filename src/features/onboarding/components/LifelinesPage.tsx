@@ -3,7 +3,7 @@ import { Image, StyleSheet, View } from 'react-native';
 
 import { AppText, Icon } from '@/components/ui';
 import { lifelineGuide, type Badge } from '@/features/quiz/data/lifelines';
-import { radius, spacing, useTheme } from '@/theme';
+import { cardEdge, radius, spacing, useTheme } from '@/theme';
 
 import { PageCopy } from './PageCopy';
 
@@ -40,7 +40,11 @@ export function LifelinesPage() {
         {lifelineGuide.map(({ name, detail, badge }) => (
           <View
             key={name}
-            style={[styles.card, { backgroundColor: colors.surfaceContainer }]}
+            style={[
+              cardEdge(colors),
+              styles.card,
+              { backgroundColor: colors.surfaceContainer },
+            ]}
           >
             <LifelineBadge badge={badge} />
             <View style={styles.text}>

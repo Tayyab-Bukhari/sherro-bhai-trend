@@ -9,6 +9,7 @@ const portraits: Partial<Record<Speaker, number>> = {
   sherro: require('../../../../assets/images/app/sherro-host.png'),
   bhabhi: require('../../../../assets/images/app/bhabhi-ji.jpg'),
   kala: require('../../../../assets/images/app/kala-don.jpg'),
+  sheru: require('../../../../assets/images/app/chota-sheru.jpg'),
 };
 
 export const speakerColor: Record<Speaker, keyof ThemeColors> = {
