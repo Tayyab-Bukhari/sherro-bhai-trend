@@ -13,6 +13,25 @@ const toQuestions = (difficulty: Difficulty, rows: Row[]): Question[] =>
     hint,
   }));
 
+/** Fictional show lore. */
+const sherroUniverse: Row[] = [
+  [
+    "In Sherro Bhai's viral auction showdown, what unbeatable bid does he raise his paddle to win?",
+    [
+      'Meri Boli... Poora Shehar!',
+      'Five Hundred Gold Coins',
+      'One Hundred Silver Bars',
+      "Kala Don's Secret Briefcase",
+    ],
+    'He did not bid money at all.',
+  ],
+  [
+    'According to Sherro Bhai, what does a lion not make?',
+    ['Noise', 'Promises', 'Tea', 'Excuses'],
+    '"Sher shor nahi karta..."',
+  ],
+];
+
 export const questionBank: Question[] = [
   ...toQuestions('easy', [
     [
@@ -123,6 +142,11 @@ export const questionBank: Question[] = [
       'He also sketched flying machines.',
     ],
   ]),
+  ...toQuestions('medium', sherroUniverse).map(q => ({
+    ...q,
+    id: `universe-${q.id}`,
+    category: 'SHERRO UNIVERSE',
+  })),
   ...toQuestions('hard', [
     [
       'What is the capital of Australia?',

@@ -5,9 +5,14 @@
 export type ThemeColors = {
   background: string;
   surface: string;
+  surfaceContainerLowest: string;
+  surfaceContainerLow: string;
   surfaceContainer: string;
+  surfaceContainerHigh: string;
+  surfaceContainerHighest: string;
   surfaceBright: string;
   outline: string;
+  outlineVariant: string;
   onSurface: string;
   onSurfaceMuted: string;
 
@@ -29,6 +34,8 @@ export type ThemeColors = {
   accent: string;
   success: string;
   onSuccess: string;
+  successContainer: string;
+  onSuccessContainer: string;
   warning: string;
   onWarning: string;
   error: string;

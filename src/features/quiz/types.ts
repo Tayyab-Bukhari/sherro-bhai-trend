@@ -7,9 +7,11 @@ export type Question = {
   options: [string, string, string, string];
   answerIndex: 0 | 1 | 2 | 3;
   hint: string;
+  /** Shown above the question. Defaults to general knowledge. */
+  category?: string;
 };
 
-export type Lifeline = 'fiftyFifty' | 'audience' | 'sherro';
+export type Lifeline = 'fiftyFifty' | 'advice' | 'call' | 'radar';
 
 export type GameStatus =
   | 'idle'
@@ -32,6 +34,10 @@ export type GameState = {
   /** Audience percentages per option on the current stage. */
   poll: number[] | null;
   hint: string | null;
+  /** Option the Risk Radar flagged as the most misleading. */
+  trap: number | null;
+  /** A game can be revived once. */
+  revived: boolean;
   /** Set when the game ends. */
   winnings: number;
 };

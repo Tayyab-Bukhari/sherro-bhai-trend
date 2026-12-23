@@ -9,8 +9,11 @@ Source: "Gop Gop Milinare" design system (Midnight Stage is the default theme).
 | monoSm | JetBrains Mono |
 
 Colour roles are defined in `src/theme/types.ts`. Themes: midnight, daylight, royal, neon.
-Base primitives: `AppText`, `AppButton`, `Screen`. Add others from the supplied design.
+Base primitives: `AppText`, `AppTextField`, `AppButton`, `IconButton`, `Icon`,
+`TopCroppedImage`, `Screen`. Add others from the supplied design.
+
+Icons are white PNGs in `assets/images/icons`, exported from the design SVGs and tinted in `Icon`.
 
 Fonts are in `assets/fonts` (SIL OFL licences alongside). After changing them: `npm run link-assets`.
 
-> No screen design yet. Screens are placeholders until the design is supplied.
+> Screens follow the SVGs in `assets/screens`. Settings has no design yet.

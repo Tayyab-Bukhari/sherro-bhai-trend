@@ -1,21 +1,50 @@
 import React from 'react';
-import { ScrollView, StatusBar, StyleSheet } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { ScrollView, StatusBar, StyleSheet, View } from 'react-native';
+import { SafeAreaView, type Edge } from 'react-native-safe-area-context';
 
-import { spacing, useTheme } from '@/theme';
+import { spacing, useTheme, type ThemeColors } from '@/theme';
 
-type Props = { children: React.ReactNode; testID?: string };
+type Props = {
+  children: React.ReactNode;
+  testID?: string;
+  background?: keyof ThemeColors;
+  /** Stays fixed above the scrolling content. */
+  header?: React.ReactNode;
+  /** Tab screens leave out `bottom`; the tab bar covers it. */
+  edges?: Edge[];
+  /** false = fixed to the screen height; the content has to fit. */
+  scroll?: boolean;
+};
 
 /** Safe area, themed background and status bar. No layout opinions. */
-export function Screen({ children, testID }: Props) {
+export function Screen({
+  children,
+  testID,
+  background = 'background',
+  header,
+  edges,
+  scroll = true,
+}: Props) {
   const { colors, isDark } = useTheme();
   return (
     <SafeAreaView
       testID={testID}
-      style={[styles.fill, { backgroundColor: colors.background }]}
+      edges={edges}
+      style={[styles.fill, { backgroundColor: colors[background] }]}
     >
       <StatusBar barStyle={isDark ? 'light-content' : 'dark-content'} />
-      <ScrollView contentContainerStyle={styles.content}>{children}</ScrollView>
+      {header}
+      {scroll ? (
+        <ScrollView
+          contentContainerStyle={styles.content}
+          keyboardShouldPersistTaps="handled"
+          automaticallyAdjustKeyboardInsets
+        >
+          {children}
+        </ScrollView>
+      ) : (
+        <View style={[styles.content, styles.fill]}>{children}</View>
+      )}
     </SafeAreaView>
   );
 }

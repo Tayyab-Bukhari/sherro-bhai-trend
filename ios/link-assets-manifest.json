@@ -40,6 +40,54 @@
     {
       "path": "assets/fonts/OFL-Montserrat.txt",
       "sha1": "c6e5a0782514a498ac406c73aee2c0fe4170188b"
+    },
+    {
+      "path": "assets/voices/voice_bid.mp3",
+      "sha1": "6c1d8230f9a89406d0ae4dbdc9a83dd86023dc60"
+    },
+    {
+      "path": "assets/voices/voice_budget.mp3",
+      "sha1": "22adc4de39cda017a4a2bd7aa579a78203d5260c"
+    },
+    {
+      "path": "assets/voices/voice_chant.mp3",
+      "sha1": "2773e7c6cc7b91467c07cc65ad6ecff58c9afc0d"
+    },
+    {
+      "path": "assets/voices/voice_cub.mp3",
+      "sha1": "faf2bc3cc320d86542ca437f497179e9e2c80a86"
+    },
+    {
+      "path": "assets/voices/voice_dinner.mp3",
+      "sha1": "0752b7e11781b6c30f6b00cae40d32e8c924429e"
+    },
+    {
+      "path": "assets/voices/voice_entry.mp3",
+      "sha1": "ca0115c9bc97c21f6acf8eeed21e1d24cf16aabf"
+    },
+    {
+      "path": "assets/voices/voice_homework.mp3",
+      "sha1": "9b0154aeb9f3b5ac836e2fc4c6dc7499e069147f"
+    },
+    {
+      "path": "assets/voices/voice_retreat.mp3",
+      "sha1": "b165275fda4f7c34c75a6a02993e0f675560e54f"
+    },
+    {
+      "path": "assets/voices/voice_rival.mp3",
+      "sha1": "17e7d4aebb25aa533a1f6aa8e24b2f2b10efb711"
+    },
+    {
+      "path": "assets/voices/voice_showdown.mp3",
+      "sha1": "66f80089f16ecb5e0eab4db8fa2bd055332be242"
+    },
+    {
+      "path": "assets/voices/voice_tuesday.mp3",
+      "sha1": "dfafca0946aff8877c209865d1138be688ffe7d9"
+    },
+    {
+      "path": "assets/voices/voice_wisdom.mp3",
+      "sha1": "bddd708d674daefd882b96d18692d603e99f2033"
     }
   ]
 }

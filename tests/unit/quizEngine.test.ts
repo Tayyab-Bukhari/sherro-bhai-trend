@@ -36,7 +36,7 @@ describe('quiz engine', () => {
     state = answer(state, false);
     expect(state.status).toBe('wrong');
     expect(state.winnings).toBe(guaranteedPrize(5));
-    expect(state.winnings).toBe(PRIZE_LADDER[3]);
+    expect(state.winnings).toBe(PRIZE_LADDER[4]);
   });
 
   it('keeps the current money on walk away', () => {
@@ -63,8 +63,8 @@ describe('quiz engine', () => {
 
   it('audience poll sums to 100 and respects 50:50 in either order', () => {
     const orders = [
-      ['audience', 'fiftyFifty'],
-      ['fiftyFifty', 'audience'],
+      ['advice', 'fiftyFifty'],
+      ['fiftyFifty', 'advice'],
     ] as const;
     for (let seed = 0; seed < 50; seed++) {
       for (const [first, second] of orders) {
@@ -78,5 +78,48 @@ describe('quiz engine', () => {
         state.hidden.forEach(i => expect(state.poll![i]).toBe(0));
       }
     }
+  });
+
+  it('radar flags a visible wrong option', () => {
+    for (let seed = 0; seed < 30; seed++) {
+      const rng = createRng(seed);
+      const state = engine.applyLifeline(
+        engine.applyLifeline(newGame(), 'fiftyFifty', rng),
+        'radar',
+        rng,
+      );
+      expect(state.trap).not.toBe(engine.currentQuestion(state)!.answerIndex);
+      expect(state.hidden).not.toContain(state.trap);
+    }
+  });
+
+  it('claims the cleared money after a correct answer', () => {
+    const state = engine.walkAway(answer(newGame(), true));
+    expect(state.status).toBe('walked');
+    expect(state.winnings).toBe(PRIZE_LADDER[0]);
+  });
+
+  it('revives once, on the same stage, with another question', () => {
+    const lost = answer(newGame(), false);
+    const spare = { ...lost.questions[0], id: 'spare' };
+    const back = engine.revive(lost, spare);
+    expect(back.status).toBe('playing');
+    expect(back.stageIndex).toBe(0);
+    expect(engine.currentQuestion(back)!.id).toBe('spare');
+    const lostAgain = answer(back, false);
+    expect(engine.revive(lostAgain, spare)).toBe(lostAgain);
+  });
+
+  it('knows when the question already had a lifeline', () => {
+    expect(engine.helpedOnQuestion(newGame())).toBe(false);
+    const helped = engine.applyLifeline(newGame(), 'call');
+    expect(engine.helpedOnQuestion(helped)).toBe(true);
+    const next = engine.nextStage(answer(helped, true));
+    expect(engine.helpedOnQuestion(next)).toBe(false);
+  });
+
+  it('recharges the last used lifeline', () => {
+    const used = engine.applyLifeline(newGame(), 'call');
+    expect(engine.rechargeLifeline(used).usedLifelines).toEqual([]);
   });
 });

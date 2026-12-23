@@ -3,11 +3,17 @@ appId: com.sherrobhai
 ---
 - launchApp:
     clearState: true
-- assertVisible: "Gop Gop Milinare"
-- tapOn: {id: "themes-button"}
-- tapOn: {id: "theme-royal"}
-- tapOn: {id: "back-button"}
-- tapOn: {id: "play-button"}
-- extendedWaitUntil: {visible: "Stage 1 / 20.*", timeout: 5000}
+- assertVisible: "GOP GOP MILINARE"
+- extendedWaitUntil: {visible: "100%", timeout: 5000}
+- tapOn: {id: "enter-button"}
+- tapOn: {id: "skip-button-0"}
+- tapOn: {id: "identifier-input"}
+- inputText: "test@gopgop.app"
+- tapOn: {id: "password-input"}
+- inputText: "secret"
+- hideKeyboard
+- tapOn: {id: "signin-button"}
+- tapOn: {id: "start-quiz"}
+- extendedWaitUntil: {visible: "STAGE 01/20", timeout: 5000}
 - tapOn: {id: "option-0"}
 - tapOn: {id: "lock-button"}

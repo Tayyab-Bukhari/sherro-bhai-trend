@@ -1,4 +1,4 @@
-// PLACEHOLDER: wiring only. Replace the markup with the supplied design.
+// PLACEHOLDER: no design supplied for this screen yet.
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import React from 'react';
 

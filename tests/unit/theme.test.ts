@@ -26,6 +26,10 @@ const PAIRS: Pair[] = [
   ['onPrimaryContainer', 'primaryContainer'],
   ['onSecondaryContainer', 'secondaryContainer'],
   ['onSuccess', 'success'],
+  ['onSuccessContainer', 'successContainer'],
+  ['onSecondary', 'secondary'],
+  ['onSurface', 'surfaceContainerHigh'],
+  ['primary', 'surfaceContainerHigh'],
   ['onErrorContainer', 'errorContainer'],
 ];
 

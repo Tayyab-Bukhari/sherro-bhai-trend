@@ -1,13 +1,22 @@
 import { useEffect, useRef, useState } from 'react';
 
-/** Seconds left. Restarts when `resetKey` changes, pauses when not running. */
+export type Clock = { key: string; left: number };
+
+/**
+ * Seconds left. Restarts when `resetKey` changes, pauses when not running.
+ * Pass `saved` and `save` to carry on after the screen has been closed.
+ */
 export function useCountdown(
   seconds: number,
-  resetKey: number,
+  resetKey: string,
   running: boolean,
   onExpire: () => void,
+  saved?: Clock | null,
+  save?: (clock: Clock) => void,
 ) {
-  const [timer, setTimer] = useState({ key: resetKey, left: seconds });
+  const [timer, setTimer] = useState<Clock>(
+    () => saved ?? { key: resetKey, left: seconds },
+  );
   const left = timer.key === resetKey ? timer.left : seconds;
   const expire = useRef(onExpire);
   expire.current = onExpire;
@@ -20,12 +29,13 @@ export function useCountdown(
       expire.current();
       return;
     }
-    const id = setTimeout(
-      () => setTimer({ key: resetKey, left: left - 1 }),
-      1000,
-    );
+    const id = setTimeout(() => {
+      const next = { key: resetKey, left: left - 1 };
+      setTimer(next);
+      save?.(next);
+    }, 1000);
     return () => clearTimeout(id);
-  }, [left, resetKey, running]);
+  }, [left, resetKey, running, save]);
 
   return left;
 }

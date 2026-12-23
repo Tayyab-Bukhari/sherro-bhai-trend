@@ -1,4 +1,7 @@
 /** Guards hand-written content: run after editing questions or dialogue. */
+import { existsSync } from 'fs';
+
+import { clips } from '@/features/dialogue/data/clips';
 import { dialogues } from '@/features/dialogue/data/lines';
 import { fillTemplate, pickLine } from '@/features/dialogue/dialogueEngine';
 import { questionBank } from '@/features/quiz/data/questions';
@@ -52,4 +55,10 @@ describe('dialogue', () => {
       pickLine('welcome', {}, rng).text,
     );
   });
+});
+
+it('has a sound file for every dialogue clip', () => {
+  clips.forEach(({ id }) =>
+    expect(existsSync(`assets/voices/voice_${id}.mp3`)).toBe(true),
+  );
 });

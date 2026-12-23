@@ -31,6 +31,7 @@ export const dialogues: Record<
   question: {
     mood: 'happy',
     lines: [
+      'Chashma utra, matlab baat serious hai! Lock karo ya lifeline lo.',
       'Stage {stage}! {prize} ka sawaal, dhyaan se.',
       'Yeh raha {prize} wala sawaal. Aaram se socho.',
       // gen:question

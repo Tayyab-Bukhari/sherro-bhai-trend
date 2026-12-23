@@ -11,6 +11,11 @@ async function get<T>(path: string): Promise<T> {
 
 const httpApi: QuizApi = {
   getGameQuestions: () => get('/game/questions'),
+  getSpareQuestion: (difficulty, excludeIds) =>
+    get(`/game/spare?difficulty=${difficulty}&exclude=${excludeIds.join(',')}`),
+  getClips: () => get('/dialogues'),
+  getLuxuryAssets: () => get('/assets'),
+  getProfile: () => get('/profile'),
   getLiveStats: () => get('/stats/live'),
   getLeaderboard: () => get('/leaderboard'),
 };

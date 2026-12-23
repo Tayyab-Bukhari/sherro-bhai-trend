@@ -7,43 +7,71 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		05C11880AB334F1992421B11 /* voice_bid.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 3F55185A37374F58A823792A /* voice_bid.mp3 */; };
 		0C80B921A6F3F58F76C31292 /* libPods-SherroBhai.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-SherroBhai.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		360BAFB9ED9F4FCE9A3F0836 /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 48D290D732C34FFEB11F30D0 /* JetBrainsMono-Regular.ttf */; };
+		3F14643C7B970461FB340904 /* SherroBlurView.m in Sources */ = {isa = PBXBuildFile; fileRef = A786BBBC1E6A513BD8C84749 /* SherroBlurView.m */; };
 		512AAFC2314BA22FEB79A196 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		56BD2716985F75A531B0030E /* SherroVoice.m in Sources */ = {isa = PBXBuildFile; fileRef = 2DFF11F55CBD677BF9C49C26 /* SherroVoice.m */; };
 		6A45D4EF2A814E158976AB7B /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0358E1CAC321494A8750B8D7 /* Montserrat-Regular.ttf */; };
 		6C25BC0DFC1E4F0DAFC1B24B /* OFL-BebasNeue.txt in Resources */ = {isa = PBXBuildFile; fileRef = BBD3E1D6449E41E7BAAB42DE /* OFL-BebasNeue.txt */; };
+		6CA0575D3F1C4A659765D794 /* voice_wisdom.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = B45B58E9BEA94911BC12C7BB /* voice_wisdom.mp3 */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
+		7C293B16B92F404383EB7D40 /* voice_budget.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 00A3DF420C594645A6A835F0 /* voice_budget.mp3 */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		833192A2CAFF4C74AB4B6509 /* JetBrainsMono-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1D6258F8F933443699DF71CF /* JetBrainsMono-SemiBold.ttf */; };
+		835F7C961FE8478B907DB8B0 /* voice_chant.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 854B8314FF44447AA18A0284 /* voice_chant.mp3 */; };
 		92E0A307889043A99190AF12 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2EF220497A1F4AE6B8157190 /* Montserrat-SemiBold.ttf */; };
 		9833DEA0E3434B75B9332C66 /* OFL-JetBrainsMono.txt in Resources */ = {isa = PBXBuildFile; fileRef = 857200C13E0643D0AB5CDE16 /* OFL-JetBrainsMono.txt */; };
+		A002670383A64CA08C13D792 /* voice_dinner.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 6DEEE63AC98E45FC88392F34 /* voice_dinner.mp3 */; };
+		A4B1F15D51DC439B97627FD2 /* voice_tuesday.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 0D4E44FFA6D643C88B6D50BE /* voice_tuesday.mp3 */; };
 		A968D0BB94EA4C09BFD2DD7E /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 299279ADC3AF41D2AE9F0D56 /* Montserrat-Medium.ttf */; };
 		B1BD686B120241458B035E64 /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A4A187B1ABD44626AAFF6431 /* Montserrat-Bold.ttf */; };
+		BCFE765C327B43E3B2F51D54 /* voice_cub.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 1D0044A368364E3EA31F69DB /* voice_cub.mp3 */; };
+		C701BA35D1A4403CBF1FB1EB /* voice_retreat.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 18F5ABBED14344E9A2E0E942 /* voice_retreat.mp3 */; };
+		CAD76D2360A445EEA16DB8EA /* voice_showdown.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 8F532446DFD44AE8866D5321 /* voice_showdown.mp3 */; };
 		D4D03A0B746544BA87A217EB /* BebasNeue-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D1B96D2777CC440E8BE999B6 /* BebasNeue-Regular.ttf */; };
+		DFF268C297DB410A9295B18B /* voice_homework.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 46D5B7D0641E4DF9951FE13C /* voice_homework.mp3 */; };
 		E7EAA4E0C9D846DCB9316DD0 /* OFL-Montserrat.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4A8AE16A7703439E9631B8C4 /* OFL-Montserrat.txt */; };
+		E9E3A01CBC534463A838B6DB /* voice_rival.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 116C1A6D24CB4718AB52F989 /* voice_rival.mp3 */; };
+		EA88C9FAA84340AC8E68141A /* voice_entry.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 039FE17617B84A4F8BC64808 /* voice_entry.mp3 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		00A3DF420C594645A6A835F0 /* voice_budget.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_budget.mp3; path = ../assets/voices/voice_budget.mp3; sourceTree = "<group>"; };
 		0358E1CAC321494A8750B8D7 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+		039FE17617B84A4F8BC64808 /* voice_entry.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_entry.mp3; path = ../assets/voices/voice_entry.mp3; sourceTree = "<group>"; };
+		0D4E44FFA6D643C88B6D50BE /* voice_tuesday.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_tuesday.mp3; path = ../assets/voices/voice_tuesday.mp3; sourceTree = "<group>"; };
+		116C1A6D24CB4718AB52F989 /* voice_rival.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_rival.mp3; path = ../assets/voices/voice_rival.mp3; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* SherroBhai.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SherroBhai.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = SherroBhai/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = SherroBhai/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = SherroBhai/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		18F5ABBED14344E9A2E0E942 /* voice_retreat.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_retreat.mp3; path = ../assets/voices/voice_retreat.mp3; sourceTree = "<group>"; };
+		1D0044A368364E3EA31F69DB /* voice_cub.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_cub.mp3; path = ../assets/voices/voice_cub.mp3; sourceTree = "<group>"; };
 		1D6258F8F933443699DF71CF /* JetBrainsMono-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "JetBrainsMono-SemiBold.ttf"; path = "../assets/fonts/JetBrainsMono-SemiBold.ttf"; sourceTree = "<group>"; };
 		299279ADC3AF41D2AE9F0D56 /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		2DFF11F55CBD677BF9C49C26 /* SherroVoice.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SherroVoice.m; path = SherroBhai/SherroVoice.m; sourceTree = "<group>"; };
 		2EF220497A1F4AE6B8157190 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-SherroBhai.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SherroBhai.debug.xcconfig"; path = "Target Support Files/Pods-SherroBhai/Pods-SherroBhai.debug.xcconfig"; sourceTree = "<group>"; };
+		3F55185A37374F58A823792A /* voice_bid.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_bid.mp3; path = ../assets/voices/voice_bid.mp3; sourceTree = "<group>"; };
+		46D5B7D0641E4DF9951FE13C /* voice_homework.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_homework.mp3; path = ../assets/voices/voice_homework.mp3; sourceTree = "<group>"; };
 		48D290D732C34FFEB11F30D0 /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "JetBrainsMono-Regular.ttf"; path = "../assets/fonts/JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
 		4A8AE16A7703439E9631B8C4 /* OFL-Montserrat.txt */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "OFL-Montserrat.txt"; path = "../assets/fonts/OFL-Montserrat.txt"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-SherroBhai.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SherroBhai.release.xcconfig"; path = "Target Support Files/Pods-SherroBhai/Pods-SherroBhai.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-SherroBhai.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-SherroBhai.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DEEE63AC98E45FC88392F34 /* voice_dinner.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_dinner.mp3; path = ../assets/voices/voice_dinner.mp3; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = SherroBhai/AppDelegate.swift; sourceTree = "<group>"; };
 		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = SherroBhai/SceneDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = SherroBhai/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		854B8314FF44447AA18A0284 /* voice_chant.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_chant.mp3; path = ../assets/voices/voice_chant.mp3; sourceTree = "<group>"; };
 		857200C13E0643D0AB5CDE16 /* OFL-JetBrainsMono.txt */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "OFL-JetBrainsMono.txt"; path = "../assets/fonts/OFL-JetBrainsMono.txt"; sourceTree = "<group>"; };
+		8F532446DFD44AE8866D5321 /* voice_showdown.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_showdown.mp3; path = ../assets/voices/voice_showdown.mp3; sourceTree = "<group>"; };
 		A4A187B1ABD44626AAFF6431 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		A786BBBC1E6A513BD8C84749 /* SherroBlurView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SherroBlurView.m; path = SherroBhai/SherroBlurView.m; sourceTree = "<group>"; };
+		B45B58E9BEA94911BC12C7BB /* voice_wisdom.mp3 */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = voice_wisdom.mp3; path = ../assets/voices/voice_wisdom.mp3; sourceTree = "<group>"; };
 		BBD3E1D6449E41E7BAAB42DE /* OFL-BebasNeue.txt */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "OFL-BebasNeue.txt"; path = "../assets/fonts/OFL-BebasNeue.txt"; sourceTree = "<group>"; };
 		D1B96D2777CC440E8BE999B6 /* BebasNeue-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "BebasNeue-Regular.ttf"; path = "../assets/fonts/BebasNeue-Regular.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
@@ -70,6 +98,8 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				2DFF11F55CBD677BF9C49C26 /* SherroVoice.m */,
+				A786BBBC1E6A513BD8C84749 /* SherroBlurView.m */,
 			);
 			name = SherroBhai;
 			sourceTree = "<group>";
@@ -135,6 +165,18 @@
 				4A8AE16A7703439E9631B8C4 /* OFL-Montserrat.txt */,
 				857200C13E0643D0AB5CDE16 /* OFL-JetBrainsMono.txt */,
 				BBD3E1D6449E41E7BAAB42DE /* OFL-BebasNeue.txt */,
+				116C1A6D24CB4718AB52F989 /* voice_rival.mp3 */,
+				3F55185A37374F58A823792A /* voice_bid.mp3 */,
+				8F532446DFD44AE8866D5321 /* voice_showdown.mp3 */,
+				6DEEE63AC98E45FC88392F34 /* voice_dinner.mp3 */,
+				46D5B7D0641E4DF9951FE13C /* voice_homework.mp3 */,
+				854B8314FF44447AA18A0284 /* voice_chant.mp3 */,
+				0D4E44FFA6D643C88B6D50BE /* voice_tuesday.mp3 */,
+				B45B58E9BEA94911BC12C7BB /* voice_wisdom.mp3 */,
+				18F5ABBED14344E9A2E0E942 /* voice_retreat.mp3 */,
+				039FE17617B84A4F8BC64808 /* voice_entry.mp3 */,
+				00A3DF420C594645A6A835F0 /* voice_budget.mp3 */,
+				1D0044A368364E3EA31F69DB /* voice_cub.mp3 */,
 			);
 			name = Resources;
 			path = "";
@@ -213,6 +255,18 @@
 				9833DEA0E3434B75B9332C66 /* OFL-JetBrainsMono.txt in Resources */,
 				6C25BC0DFC1E4F0DAFC1B24B /* OFL-BebasNeue.txt in Resources */,
 				512AAFC2314BA22FEB79A196 /* PrivacyInfo.xcprivacy in Resources */,
+				E9E3A01CBC534463A838B6DB /* voice_rival.mp3 in Resources */,
+				05C11880AB334F1992421B11 /* voice_bid.mp3 in Resources */,
+				CAD76D2360A445EEA16DB8EA /* voice_showdown.mp3 in Resources */,
+				A002670383A64CA08C13D792 /* voice_dinner.mp3 in Resources */,
+				DFF268C297DB410A9295B18B /* voice_homework.mp3 in Resources */,
+				835F7C961FE8478B907DB8B0 /* voice_chant.mp3 in Resources */,
+				A4B1F15D51DC439B97627FD2 /* voice_tuesday.mp3 in Resources */,
+				6CA0575D3F1C4A659765D794 /* voice_wisdom.mp3 in Resources */,
+				C701BA35D1A4403CBF1FB1EB /* voice_retreat.mp3 in Resources */,
+				EA88C9FAA84340AC8E68141A /* voice_entry.mp3 in Resources */,
+				7C293B16B92F404383EB7D40 /* voice_budget.mp3 in Resources */,
+				BCFE765C327B43E3B2F51D54 /* voice_cub.mp3 in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -300,6 +354,8 @@
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
 				761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */,
+				56BD2716985F75A531B0030E /* SherroVoice.m in Sources */,
+				3F14643C7B970461FB340904 /* SherroBlurView.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

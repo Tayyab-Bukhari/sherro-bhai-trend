@@ -16,6 +16,8 @@ export const initialState: GameState = {
   hidden: [],
   poll: null,
   hint: null,
+  trap: null,
+  revived: false,
   winnings: 0,
 };
 
@@ -57,18 +59,23 @@ export function reveal(s: GameState): GameState {
   };
 }
 
+const freshStage = {
+  selected: null,
+  hidden: [],
+  poll: null,
+  hint: null,
+  trap: null,
+};
+
 export function nextStage(s: GameState): GameState {
   if (s.status !== 'correct') {
     return s;
   }
   return {
     ...s,
+    ...freshStage,
     status: 'playing',
     stageIndex: s.stageIndex + 1,
-    selected: null,
-    hidden: [],
-    poll: null,
-    hint: null,
   };
 }
 
@@ -78,11 +85,48 @@ export function timeUp(s: GameState): GameState {
     : s;
 }
 
+/** Stages answered correctly so far. */
+export const clearedStages = (s: GameState) =>
+  s.status === 'correct' || s.status === 'won'
+    ? s.stageIndex + 1
+    : s.stageIndex;
+
 export function walkAway(s: GameState): GameState {
-  return s.status === 'playing'
-    ? { ...s, status: 'walked', winnings: walkAwayPrize(s.stageIndex) }
+  return s.status === 'playing' || s.status === 'correct'
+    ? { ...s, status: 'walked', winnings: walkAwayPrize(clearedStages(s)) }
     : s;
 }
+
+/**
+ * Second chance on the same stage, once per game. The question is swapped,
+ * because the old answer has already been shown.
+ */
+export function revive(s: GameState, replacement: Question): GameState {
+  if (s.revived || (s.status !== 'wrong' && s.status !== 'timeout')) {
+    return s;
+  }
+  const questions = [...s.questions];
+  questions[s.stageIndex] = replacement;
+  return {
+    ...s,
+    ...freshStage,
+    questions,
+    status: 'playing',
+    revived: true,
+    winnings: 0,
+  };
+}
+
+/** Makes the most recently used lifeline available again. */
+export function rechargeLifeline(s: GameState): GameState {
+  return s.status === 'playing' && s.usedLifelines.length
+    ? { ...s, usedLifelines: s.usedLifelines.slice(0, -1) }
+    : s;
+}
+
+/** True once a lifeline has already helped with the question on screen. */
+export const helpedOnQuestion = (s: GameState) =>
+  s.hidden.length > 0 || s.poll !== null || s.hint !== null || s.trap !== null;
 
 export function applyLifeline(
   s: GameState,
@@ -113,8 +157,8 @@ export function applyLifeline(
         poll: s.poll && redistribute(s.poll, hidden, answerIndex),
       };
     }
-    case 'audience': {
-      const poll = audiencePoll(answerIndex, rng);
+    case 'advice': {
+      const poll = confidencePoll(answerIndex, rng);
       return {
         ...next,
         poll: s.hidden.length
@@ -122,13 +166,23 @@ export function applyLifeline(
           : poll,
       };
     }
-    case 'sherro':
+    case 'call':
       return { ...next, hint: question.hint };
+    case 'radar': {
+      const wrong = [0, 1, 2, 3].filter(
+        i => i !== answerIndex && !s.hidden.includes(i),
+      );
+      // Agree with the AI advice if it has already named a favourite.
+      const trap = s.poll
+        ? wrong.reduce((a, b) => (s.poll![b] > s.poll![a] ? b : a))
+        : shuffle(wrong, rng)[0];
+      return { ...next, trap };
+    }
   }
 }
 
-/** Dummy audience: the right answer gets 45-70%, the rest is split. Sums to 100. */
-function audiencePoll(answerIndex: number, rng: Rng): number[] {
+/** Dummy AI confidence: the right answer gets 45-70%, the rest is split. Sums to 100. */
+function confidencePoll(answerIndex: number, rng: Rng): number[] {
   const correct = randomInt(rng, 45, 70);
   let left = 100 - correct;
   const rest = [0, 1].map(() => {
