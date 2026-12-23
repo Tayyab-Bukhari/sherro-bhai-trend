@@ -1,0 +1,13 @@
+# Device smoke test. Install Maestro (https://maestro.mobile.dev), run the app, then: npm run e2e
+appId: com.sherrobhai
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Gop Gop Milinare"
+- tapOn: {id: "themes-button"}
+- tapOn: {id: "theme-royal"}
+- tapOn: {id: "back-button"}
+- tapOn: {id: "play-button"}
+- extendedWaitUntil: {visible: "Stage 1 / 20.*", timeout: 5000}
+- tapOn: {id: "option-0"}
+- tapOn: {id: "lock-button"}

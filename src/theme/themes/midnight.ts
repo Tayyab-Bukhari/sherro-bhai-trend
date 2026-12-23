@@ -1,0 +1,38 @@
+import type { Theme } from '../types';
+
+/** Default theme. Values come from the "Gop Gop Milinare" design system. */
+export const midnight: Theme = {
+  id: 'midnight',
+  name: 'Midnight Stage',
+  isDark: true,
+  colors: {
+    background: '#0E131F',
+    surface: '#0E131F',
+    surfaceContainer: '#1B1F2C',
+    surfaceBright: '#343947',
+    outline: '#8D90A0',
+    onSurface: '#DEE2F4',
+    onSurfaceMuted: '#C3C6D7',
+    primary: '#B4C5FF',
+    onPrimary: '#002A78',
+    primaryContainer: '#2563EB',
+    onPrimaryContainer: '#FFFFFF',
+    secondary: '#FFC640',
+    onSecondary: '#402D00',
+    secondaryContainer: '#E3AA00',
+    onSecondaryContainer: '#271900',
+    tertiary: '#FFB596',
+    onTertiary: '#581E00',
+    tertiaryContainer: '#BC4800',
+    onTertiaryContainer: '#FFFFFF',
+    accent: '#FBBF24',
+    success: '#10B981',
+    onSuccess: '#002113',
+    warning: '#F59E0B',
+    onWarning: '#2A1700',
+    error: '#FFB4AB',
+    onError: '#690005',
+    errorContainer: '#93000A',
+    onErrorContainer: '#FFDAD6',
+  },
+};
